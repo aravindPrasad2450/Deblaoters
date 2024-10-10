@@ -1,0 +1,3 @@
+Dism /Online /Cleanup-Image /RestoreHealth /Source:wim:F:\Sources\Install.wim:1 /limitaccess
+chkdsk C: /f /r /x
+sfc /scannow
